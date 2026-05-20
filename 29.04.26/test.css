@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Layout do Fundo */
+.hero {
+    height: 100vh;
+    width: 100%;
+    /* Imagem de acampamento similar à da foto "Hero Section - Darlan.png" */
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)), 
+                url('https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Menu Superior */
+.navbar {
+    display: flex;
+    background-color: #58b8e0;
+    border-bottom: 2px solid #000;
+}
+
+.nav-item {
+    flex: 1;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: 500;
+    border-right: 2px solid #000;
+    cursor: pointer;
+}
+
+.nav-item:last-child { border-right: none; }
+
+/* Conteúdo do Topo */
+.top-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+}
+
+.branding h1 {
+    font-size: 3.5rem;
+    font-style: italic;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.cyan { color: #00d4ff; }
+.white { color: #fff; }
+
+.branding p {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+}
+
+/* Barra de Pesquisa */
+.search-container {
+    background: white;
+    display: flex;
+    align-items: center;
+    padding: 8px 20px;
+    border-radius: 50px;
+    width: 450px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.search-container input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 0 10px;
+    font-size: 1rem;
+}
+
+.search-container .material-icons { color: #888; }
+
+/* Prova Social (Estrelas) */
+.social-proof {
+    text-align: right;
+    color: #000;
+    font-weight: bold;
+}
+
+.stars {
+    color: #ffcc00;
+    margin-top: 5px;
+}
+
+/* Botões Inferiores */
+.bottom-actions {
+    padding: 0 0 80px 80px;
+    display: flex;
+    gap: 150px;
+}
+
+.btn {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 18px 45px;
+    border-radius: 40px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #d35400;
+}

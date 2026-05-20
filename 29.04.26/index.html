@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Futurista</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="dashboard">
+        <header>
+            <h2>Dashboard</h2>
+        </header>
+
+        <aside>
+            <nav>
+                <ul>
+                    <li>DASHBOARD</li>
+                    <li>ANALYTICS</li>
+                    <li>SISTEMA</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main>
+            <section class="stats-grid">
+                <div class="card"><h3>84%</h3><p>ESTABILIDADE</p></div>
+                <div class="card"><h3>1.2ms</h3><p>LATÊNCIA</p></div>
+                <div class="card"><h3>42</h3><p>ALERTAS</p></div>
+                <div class="card"><h3>OK</h3><p>STATUS</p></div>
+            </section>
+
+            <section class="main-chart">
+                <canvas id="meuGrafico"></canvas>
+            </section>
+        </main>
+
+        <footer>
+            <p>TERMINAL V.2.0.26 — STATUS: OPERACIONAL</p>
+        </footer>
+    </div>
+
+    <script>
+        // Configuração do Gráfico
+        const ctx = document.getElementById('meuGrafico').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['00h', '04h', '08h', '12h', '16h', '20h', '24h'],
+                datasets: [{
+                    label: 'Tráfego de Dados (GB/s)',
+                    data: [12, 19, 15, 25, 22, 30, 28],
+                    borderColor: '#00f2ff',
+                    backgroundColor: 'rgba(0, 242, 255, 0.1)',
+                    borderWidth: 2,
+                    fill: true,
+                    tension: 0.4 // Deixa a linha curvada "futurista"
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { grid: { color: '#333' }, ticks: { color: '#888' } },
+                    x: { grid: { display: false }, ticks: { color: '#888' } }
+                },
+                plugins: {
+                    legend: { labels: { color: '#fff' } }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

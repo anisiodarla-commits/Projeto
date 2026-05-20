@@ -1,0 +1,29 @@
+.body { 
+
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #234da8, #257af9);
+  color: #09338d;
+}
+
+.card {
+  width: 300px;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #000000;
+}
+
+a {
+  display: inline-block;
+  background-color: #78818b;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  margin: 5px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+span {
+  color: red;
+  border: 1px solid red;
+}

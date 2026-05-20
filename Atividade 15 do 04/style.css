@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2783ec, #c573e6);
+    padding: 20px;
+}
+
+.container {
+    background: rebeccapurple;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 12px;
+} 
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+input:focus, select:focus {
+    border-color: #7051b8;
+    outline: none;
+}
+
+input:invalid:focus {
+    border-color: red;
+}
+
+input:valid{
+    border-color: green;
+}
+
+.radio-group {
+    margin-top: 15px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.radio-group input {
+    width: auto;
+}
+.checkbox {
+    margin-top: 15px;
+}
+
+.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+.checkbox input {
+    width: auto;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: #3a0ca3;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+button:hover {
+    background: #5a189a;
+    transform: scale(1.05);
+}

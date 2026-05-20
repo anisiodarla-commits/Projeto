@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgb(0, 0, 0);
+  color: rgb(0, 110, 255);
+  padding: 15px;
+}
+
+.header ul {
+  list-style: none;
+}
+
+.header li {
+  display: inline-block;
+  margin-left: 15px;
+}
+
+.hero {
+  height: 300px;
+  background: url("https://img.freepik.com/vetores-gratis/fundo-preto-de-estilo-3d-com-camada-de-papel_206725-669.jpg?semt=ais_hybrid&w=740&q=80");
+  background-size: cover;
+  color: white;
+  text-align: center;
+  padding-top: 120px;
+}
+
+.container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.product-card {
+  display: inline-block;
+  width: 250px;
+  background: white;
+  margin: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  padding: 5px;
+  font-size: 12px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+}
+
+.btn-buy {
+  background: #111111;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.btn-ajuda {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #111;
+  color: white;
+  border: none;
+}
+
+.modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+}
+
+.modal-box {
+  background: white;
+  width: 200px;
+  padding: 20px;
+  margin: 100px auto;
+  text-align: center;
+}

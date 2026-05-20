@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #050505;
+    color: #00f2ff;
+}
+
+.dashboard {
+    display: grid;
+    height: 100vh;
+    /* Desktop layout */
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 40px;
+    grid-template-areas: 
+        "aside header"
+        "aside main"
+        "aside footer";
+}
+
+header { grid-area: header; background: #0a0a0a; border-bottom: 1px solid #00f2ff33; display: flex; align-items: center; padding: 0 20px; }
+aside  { grid-area: aside; background: #000; border-right: 1px solid #00f2ff33; padding: 20px; }
+main   { grid-area: main; padding: 20px; overflow-y: auto; background: radial-gradient(circle at top right, #0a111a, #050505); }
+footer { grid-area: footer; background: #000; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; opacity: 0.6; }
+
+aside ul { list-style: none; }
+aside li { margin-bottom: 20px; cursor: pointer; letter-spacing: 2px; font-size: 0.9rem; }
+aside li:hover { color: #fff; text-shadow: 0 0 8px #00f2ff; }
+
+/* REQUISITO: Auto-fit de 1 a 4 colunas */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #00f2ff22;
+    padding: 20px;
+    border-radius: 4px;
+    text-align: left;
+}
+
+.card h3 { font-size: 1.8rem; margin-bottom: 5px; color: #fff; }
+.card p { font-size: 0.7rem; color: #00f2ff; letter-spacing: 1px; }
+
+/* Área do Gráfico */
+.main-chart {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid #00f2ff22;
+    padding: 20px;
+    height: 400px; /* Altura para o gráfico respirar */
+    border-radius: 4px;
+}
+
+/* RESPONSIVIDADE MOBILE */
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-rows: 60px 1fr 40px 60px;
+        grid-template-areas: 
+            "header"
+            "main"
+            "footer"
+            "aside";
+    }
+
+    aside {
+        border-right: none;
+        border-top: 1px solid #00f2ff33;
+    }
+
+    aside ul {
+        display: flex;
+        justify-content: space-around;
+        padding: 0;
+    }
+}
